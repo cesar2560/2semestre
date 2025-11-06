@@ -1,0 +1,30 @@
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy para Windows                              
+-------------------------------------------------------------------------------
+
+  Iniciado: quinta-feira, 6 de novembro de 2025 20:21:18
+   Origem : C:\GestorArquivos\Documentos\
+     Dest : C:\GestorArquivos\Backups\
+
+    Arquivos: *.*
+	    
+  Op‡äes: *.* /S /E /COPYALL /R:2 /W:2 
+
+------------------------------------------------------------------------------
+
+ERRO: vocˆ nÆo tem o direito de usu rio Gerenciar Auditoria.
+*****  Vocˆ precisa disso para copiar as informa‡äes de auditoria (/COPY:U ou /COPYALL).
+
+              Uso Simples :: ROBOCOPY origem destino /MIR
+
+                   origem :: Diret¢rio de Origem (unidade:\caminho ou
+                             \\servidor\compartilhamento\caminho).
+                  destino :: Diret¢rio de Destino  (unidade:\caminho ou
+                             \\servidor\compartilhamento\caminho).
+                     /MIR :: espelhar uma  rvore de diret¢rio completa.
+
+    Para obter mais informa‡äes sobre uso, execute ROBOCOPY /?
+
+                                                          
+****  /MIR pode EXCLUIR arquivos e tamb‚m copi -los!
